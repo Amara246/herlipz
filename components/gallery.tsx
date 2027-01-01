@@ -38,6 +38,9 @@ export function Gallery() {
               <span className="social-platform">ONLYFANS</span>
               <span className="social-handle">her_lipz</span>
             </a>
+            <a href="https://full-measure.org/4/e61f2a1ed83f58a86f9d4f8224cab619" target="_blank" rel="noopener noreferrer">
+              <span className="social-platform">SPONSORED ✨</span>
+            </a>
           </nav>
         </div>
 

@@ -1,18 +1,41 @@
-import { Gallery } from '@/components/gallery'
+import Link from 'next/link'
+import { AdSlot } from '@/components/ad-slot'
+
+const LINKS = [
+  { label: 'CLIPS', emoji: '🎥', href: 'https://iwantclips.com/store/780477/her_lipz_' },
+  { label: 'FANSLY', emoji: '🔥', href: 'https://fansly.com/Her_Lipz' },
+  { label: 'ONLYFANS', emoji: '✨', href: 'https://onlyfans.com/her_lipz' },
+]
 
 export default function Page() {
   return (
-    <main className="site-shell">
-      <header className="brand-header" aria-label="HerLipz">
-        <div className="brand-wordmark">HerLipz<span className="brand-heart">♡</span></div>
-      </header>
+    <>
+      <main className="page-shell" aria-label="Her Lipz links">
+        <AdSlot scriptKey="f4e0e840842e1285e5fbcfbc725372c7" />
 
-      <Gallery />
+        <nav className="link-list" aria-label="Her Lipz links">
+          {LINKS.map(({ label, emoji, href }) => (
+            <a
+              key={label}
+              className="link-button"
+              href={href}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <span>{label}</span>
+              <span className="emoji" aria-hidden="true">
+                {emoji}
+              </span>
+            </a>
+          ))}
+        </nav>
 
-      <footer className="site-footer">
-        <p>© 2026 HerLipz. All rights reserved.</p>
-        <div className="footer-hearts" aria-hidden="true">♡ ♡ ♡</div>
+        <AdSlot scriptKey="506c7f5488c9373b85d83842e240dea0" />
+      </main>
+
+      <footer className="footer">
+        <Link href="/privacy">Privacy</Link>
       </footer>
-    </main>
+    </>
   )
 }

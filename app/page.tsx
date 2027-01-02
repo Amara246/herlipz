@@ -9,23 +9,21 @@ type LinkItem = {
 }
 
 const LINKS: LinkItem[] = [
-  { label: 'CLIPS', emoji: '🎥', href: 'https://iwantclips.com/store/780477/her_lipz_' },
-  { label: 'FANSLY', emoji: '🔥', href: 'https://fansly.com/Her_Lipz' },
-  { label: 'ONLYFANS', emoji: '✨', href: 'https://onlyfans.com/her_lipz' },
   {
     label: 'SPONSORED',
     emoji: '✨',
-    href: 'https://full-measure.org/4/e61f2a1ed83f58a86f9d4f8224cab619',
+    href: 'https://full-measure.org',
     sponsored: true,
   },
+  { label: 'CLIPS', emoji: '🎥', href: 'https://iwantclips.com/store/780477/her_lipz_' },
+  { label: 'FANSLY', emoji: '🔥', href: 'https://fansly.com/Her_Lipz' },
+  { label: 'ONLYFANS', emoji: '✨', href: 'https://onlyfans.com/her_lipz' },
 ]
 
 export default function Page() {
   return (
     <>
       <main className="page-shell" aria-label="Her Lipz links">
-        <AdSlot scriptKey="f4e0e840842e1285e5fbcfbc725372c7" />
-
         <nav className="link-list" aria-label="Her Lipz links">
           {LINKS.map(({ label, emoji, href, sponsored }) => (
             <a

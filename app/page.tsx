@@ -27,7 +27,7 @@ export default function Page() {
           <div className="avatar-ring">
             <Image
               className="avatar"
-              src="/avatar.png"
+              src="/IMG_0541.jpeg"
               alt="Her Lipz"
               width={220}
               height={220}
